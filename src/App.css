@@ -1,0 +1,908 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', Arial, sans-serif;
+  color: #172b45;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.navbar {
+  min-height: 82px;
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #ffffff;
+}
+
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #12345a;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  color: #12345a;
+}
+
+.brand span {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #64748b;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.navbar nav a {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.navbar nav a:hover {
+  color: #1672c5;
+}
+
+.hero {
+  min-height: 520px;
+  background:
+    linear-gradient(90deg, rgba(9, 35, 65, .85), rgba(9, 35, 65, .30)),
+    url('/images/main-building.png') center/cover no-repeat;
+}
+
+.hero-overlay {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 65px 9%;
+}
+
+.hero-content {
+  max-width: 680px;
+  color: white;
+}
+
+.eyebrow,
+.section-label {
+  color: #2187d5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  margin: 20px 0;
+  font-weight: 800;
+}
+
+.hero-content p {
+  max-width: 530px;
+  color: #e2e8f0;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.primary-button {
+  display: inline-block;
+  margin-top: 20px;
+  background: #1680d4;
+  color: white;
+  padding: 15px 23px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.primary-button:hover {
+  background: #0b64ad;
+}
+
+.section {
+  padding: 85px 8%;
+}
+
+.intro {
+  max-width: 1050px;
+  margin: auto;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: clamp(27px, 4vw, 36px);
+  color: #12345a;
+  margin: 15px 0;
+}
+
+.intro p,
+.section-heading p,
+.gallery-section > p {
+  color: #64748b;
+  line-height: 1.8;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.trades-section {
+  background: #f4f8fc;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.trade-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.trade-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(15, 45, 75, .07);
+  transition: transform .2s;
+}
+
+.trade-card:hover {
+  transform: translateY(-5px);
+}
+
+.trade-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.trade-content {
+  padding: 25px;
+}
+
+.trade-icon {
+  font-size: 25px;
+}
+
+.trade-content h3 {
+  color: #12345a;
+  font-size: 19px;
+}
+
+.trade-content p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.facility-grid > div {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2eaf3;
+  box-shadow: 0 5px 18px rgba(20, 55, 90, 0.07);
+  text-align: center;
+  font-size: 34px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.facility-grid > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(20, 55, 90, 0.13);
+}
+
+.facility-grid h3 {
+  color: #123b65;
+  font-size: 18px;
+  margin: 14px 0 0;
+}
+
+@media (max-width: 768px) {
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .facility-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.gallery-section {
+  text-align: center;
+  background: #f4f8fc;
+}
+
+.gallery-placeholder {
+  max-width: 900px;
+  margin: 30px auto 0;
+  padding: 75px 20px;
+  background: white;
+  color: #64748b;
+  border: 2px dashed #b9cce0;
+  border-radius: 10px;
+}
+
+.admission-section {
+  background: #12345a;
+  padding: 75px 8%;
+  text-align: center;
+  color: white;
+}
+
+.admission-section h2 {
+  font-size: 32px;
+}
+
+.admission-section p {
+  color: #d8e5f3;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 45px 8% 20px;
+  background: #091d34;
+  color: white;
+  text-align: center;
+}
+
+footer h2 {
+  letter-spacing: 2px;
+}
+
+footer p {
+  color: #b7c6d8;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #30445b;
+  margin-top: 30px;
+  padding-top: 20px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .trade-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar nav {
+    gap: 12px;
+  }
+
+  .navbar nav a {
+    font-size: 12px;
+  }
+
+  .hero,
+  .hero-overlay {
+    min-height: 430px;
+  }
+
+  .hero-overlay {
+    padding: 45px 7%;
+  }
+
+  .section {
+    padding: 60px 6%;
+  }
+
+  .trade-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admission-section h2 {
+    font-size: 25px;
+  }
+}
+
+/* Trade page styles */
+
+.trade-card > a {
+  display: block;
+  color: inherit;
+  height: 100%;
+}
+
+.trade-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #1680d4;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.trade-hero {
+  min-height: 360px;
+  padding: 75px 8%;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: white;
+}
+
+.trade-hero h1 {
+  font-size: clamp(35px, 5vw, 55px);
+  margin: 18px 0 10px;
+}
+
+.trade-hero p {
+  color: #e2e8f0;
+  font-size: 17px;
+}
+
+.trade-detail {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.trade-detail > p {
+  color: #64748b;
+  line-height: 1.9;
+  max-width: 850px;
+  margin-bottom: 45px;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.skill-card {
+  background: #f3f7fb;
+  border-radius: 8px;
+  padding: 22px;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-card span {
+  color: #1680d4;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.trade-enquiry {
+  margin-top: 55px;
+  padding: 40px;
+  border-radius: 10px;
+  background: #12345a;
+  color: white;
+}
+
+.trade-enquiry h2 {
+  color: white;
+}
+
+.trade-enquiry p {
+  color: #d8e5f3;
+}
+
+@media (max-width: 600px) {
+  .trade-hero {
+    min-height: 300px;
+    padding: 45px 6%;
+  }
+
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trade-enquiry {
+    padding: 25px;
+  }
+}
+
+/* About Us details */
+.about-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.about-details > div {
+  background: #f1f6fc;
+  padding: 28px 24px;
+  border-radius: 12px;
+  border-bottom: 4px solid #1765ad;
+}
+
+.about-details h3 {
+  color: #123b65;
+  margin: 12px 0;
+  font-size: 20px;
+}
+
+.about-details p {
+  color: #536579;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.mission-vision > div {
+  padding: 30px;
+  border-radius: 12px;
+  background: #123b65;
+  color: #ffffff;
+}
+
+.mission-vision h3 {
+  color: #ffffff;
+  font-size: 23px;
+  margin: 0 0 15px;
+}
+
+.mission-vision p {
+  color: #e3edf8;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .about-details {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Photo Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.gallery-item {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(20, 55, 90, 0.09);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(20, 55, 90, 0.15);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-item h3 {
+  color: #123b65;
+  font-size: 19px;
+  padding: 18px 20px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item img {
+    height: 240px;
+  }
+}
+
+/* Admissions Section */
+.admission-section {
+  padding: 65px 8%;
+  background: #eff6ff;
+  color: #1e293b;
+  text-align: center;
+  border-radius: 16px;
+  margin: 40px auto;
+}
+
+
+.admission-section h2 {
+  color: #123b70;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+  display: inline-block;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #2563eb;
+}
+
+
+.admission-section > p {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.admission-details {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(15, 40, 75, 0.08);
+}
+
+.admission-details h3 {
+  color: #164b85;
+  font-size: 20px;
+  margin: 22px 0 10px;
+}
+
+.admission-details h3:first-child {
+  margin-top: 0;
+}
+
+.admission-details p {
+  color: #475569;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.admission-details ol {
+  padding-left: 24px;
+  margin: 10px 0 0;
+}
+
+.admission-details li {
+  color: #475569;
+  padding: 7px 0;
+  line-height: 1.5;
+}
+
+.admission-section .primary-button {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .admission-section {
+    padding: 40px 18px;
+    margin: 25px 12px;
+  }
+
+  .admission-section h2 {
+    font-size: 26px;
+  }
+
+  .admission-details {
+    padding: 22px 18px;
+  }
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 8%;
+  background: #f8fafc;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1100px;
+  margin: 35px auto 0;
+}
+
+.contact-card {
+  background: #ffffff;
+  padding: 28px 22px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 18px rgba(15, 40, 75, 0.06);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 40, 75, 0.12);
+}
+
+.contact-card h3 {
+  color: #164b85;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  color: #475569;
+  line-height: 1.8;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section {
+    padding: 40px 18px;
+  }
+}
+
+/* Website Footer */
+.site-footer {
+  background: #12345a;
+  color: #ffffff;
+  margin-top: 50px;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 20px 35px;
+  text-align: center;
+}
+
+.footer-content h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.footer-location {
+  color: #bfdbfe;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.footer-content > p {
+  line-height: 1.8;
+  color: #e2e8f0;
+}
+
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 22px 0;
+}
+
+.footer-contact a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-contact a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+.footer-content .footer-management {
+  color: #bfdbfe;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  background: #0b2544;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 16px 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .footer-content h2 {
+    font-size: 20px;
+  }
+
+  .footer-contact {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* Trade Course Information */
+.course-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1000px;
+  margin: 35px auto 50px;
+}
+
+.course-info-card {
+  background: #ffffff;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(15, 40, 75, 0.06);
+}
+
+.course-info-card > span {
+  font-size: 32px;
+}
+
+.course-info-card h3 {
+  color: #164b85;
+  font-size: 18px;
+  margin: 12px 0 8px;
+}
+
+.course-info-card p {
+  color: #475569;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.trade-content-block {
+  max-width: 1050px;
+  margin: 45px auto;
+}
+
+.trade-content-block h2 {
+  color: #123b70;
+  font-size: 26px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #dbeafe;
+}
+
+.trade-content-block > p {
+  color: #475569;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.career-card {
+  background: #f0f6ff;
+  border: 1px solid #dbeafe;
+  padding: 18px 20px;
+  border-radius: 10px;
+  color: #334155;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.career-card span {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.trade-detail .trade-enquiry {
+  margin-top: 55px;
+}
+
+@media (max-width: 700px) {
+  .course-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trade-content-block h2 {
+    font-size: 22px;
+  }
+}
