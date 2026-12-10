@@ -1,4 +1,4 @@
-
+import { useEffect, useState } from 'react'
 import { BrowserRouter, Routes, Route, Link, useParams } from 'react-router-dom'
 import './App.css'
 
@@ -543,6 +543,19 @@ function Footer() {
 
 
 function App() {
+  const [showBackToTop, setShowBackToTop] = useState(false)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowBackToTop(window.scrollY > 300)
+    }
+
+    window.addEventListener('scroll', handleScroll)
+    handleScroll()
+
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
   return (
     <BrowserRouter>
       <Header />
@@ -552,6 +565,16 @@ function App() {
         <Route path="*" element={<main className="section"><h2>Page not found</h2><Link to="/">Return Home</Link></main>} />
       </Routes>
       <Footer />
+
+      {showBackToTop && (
+        <button
+          className="back-to-top"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label="Back to top"
+        >
+          ↑
+        </button>
+      )}
     </BrowserRouter>
   )
 }
