@@ -319,37 +319,115 @@ function HomePage() {
 
 
       
-      <section className="gallery-section section" id="gallery">
-        <div className="section-heading">
-          <span className="section-label">CAMPUS LIFE</span>
-          <h2>Life at Acharya ITI</h2>
-          <p>
-            A glimpse of our institute, workshops and practical training environment.
-          </p>
-        </div>
+      
 
-        <div className="gallery-grid">
-          <div className="gallery-item">
-            <img src="/images/main-building.png" alt="Acharya ITI main building" />
-            <h3>Our Institute</h3>
-          </div>
 
-          <div className="gallery-item">
-            <img src="/images/electronics-lab.png" alt="Electronics Mechanic workshop" />
-            <h3>Electronics Mechanic</h3>
-          </div>
+<section className="gallery-section section" id="gallery">
+  <div className="section-heading">
+    <span className="section-label">CAMPUS LIFE</span>
+    <h2>Life at Acharya ITI</h2>
+    <p>
+      Explore our technical training, sports and student activities.
+    </p>
+  </div>
 
-          <div className="gallery-item">
-            <img src="/images/fitter-workshop.png" alt="Fitter workshop" />
-            <h3>Fitter Workshop</h3>
-          </div>
+  <div className="gallery-categories">
 
-          <div className="gallery-item">
-            <img src="/images/turner-workshop.png" alt="Turner workshop" />
-            <h3>Turner Workshop</h3>
-          </div>
-        </div>
-      </section>
+    <details className="gallery-category-card">
+      <summary>
+        <h3>Workshop &amp; Lab Training</h3>
+        <p>Developing practical knowledge and technical skills.</p>
+        <span>View Photos +</span>
+      </summary>
+      <div className="category-photo-grid">
+        {["workshop1.jpeg", "workshop2.jpeg", "workshop3.jpeg", "workshop4.jpeg"].map(photo => (
+          <img key={photo} src={`/images/workshops/${photo}`} alt="Workshop training" />
+        ))}
+      </div>
+    </details>
+
+    <details className="gallery-category-card">
+      <summary>
+        <h3>Sports Activities</h3>
+        <p>Encouraging teamwork, fitness and sportsmanship.</p>
+        <span>View Photos +</span>
+      </summary>
+      <div className="category-photo-grid">
+        {["sports1.jpeg", "sports2.jpeg", "sports3.jpeg", "sports4.jpeg", "sports5.jpeg", "sports6.jpeg"].map(photo => (
+          <img key={photo} src={`/images/sports/${photo}`} alt="Sports activities" />
+        ))}
+      </div>
+    </details>
+
+    <details className="gallery-category-card">
+      <summary>
+        <h3>Audio-Visual Classes</h3>
+        <p>Supporting interactive and effective learning.</p>
+        <span>View Photos +</span>
+      </summary>
+      <div className="category-photo-grid">
+        {["AV1.jpeg", "AV2.jpeg", "AV3.jpeg", "AV4.jpeg", "AV5.jpeg"].map(photo => (
+          <img key={photo} src={`/images/audio-visual/${photo}`} alt="Audio-Visual classes" />
+        ))}
+      </div>
+    </details>
+
+    <details className="gallery-category-card">
+      <summary>
+        <h3>Campus &amp; Infrastructure</h3>
+        <p>A supportive environment for technical education.</p>
+        <span>View Photos +</span>
+      </summary>
+      <div className="category-photo-grid">
+        {[
+          "/images/main-building.png",
+          "/images/electronics-lab.png",
+          "/images/fitter-workshop.png",
+          "/images/turner-workshop.png"
+        ].map(photo => (
+          <img key={photo} src={photo} alt="Acharya ITI campus and facilities" />
+        ))}
+      </div>
+    </details>
+
+    <details className="gallery-category-card">
+  <summary>
+    <h3>Placement Activities</h3>
+    <p>Preparing trainees for employment and career opportunities.</p>
+    <span>View Photos +</span>
+  </summary>
+  <div className="category-photo-grid">
+    {["place1.jpeg", "place2.jpeg", "place3.jpeg", "place4.jpeg"].map(photo => (
+      <img
+        key={photo}
+        src={`/images/placement/${photo}`}
+        alt="Placement activities at Acharya ITI"
+      />
+    ))}
+  </div>
+</details>
+
+<details className="gallery-category-card">
+  <summary>
+    <h3>Convocation &amp; Events</h3>
+    <p>Celebrating achievements and memorable institute events.</p>
+    <span>View Photos +</span>
+  </summary>
+  <div className="category-photo-grid">
+    {["con1.jpeg", "con2.jpeg", "con3.jpeg", "con5.jpeg"].map(photo => (
+      <img
+        key={photo}
+        src={`/images/convocation/${photo}`}
+        alt="Convocation and events at Acharya ITI"
+      />
+    ))}
+  </div>
+</details>
+
+    
+  </div>
+</section>
+
 
 
 <section className="admission-section" id="admissions">
