@@ -7,7 +7,7 @@ const trades = [
   {
     name: 'Electronics Mechanic',
     slug: 'electronics-mechanic',
-    image: '/images/electronics-lab.png',
+    image: '/images/electronics-lab.jpg',
     icon: '⚡',
     description:
       'Electronics Mechanic is a two-year technical training course covering electronic components, circuits, instruments, equipment testing, maintenance and troubleshooting.',
@@ -37,7 +37,7 @@ const trades = [
   {
     name: 'Fitter',
     slug: 'fitter',
-    image: '/images/fitter-workshop.png',
+    image: '/images/fitter-workshop.jpg',
     icon: '⚙️',
     description:
       'Fitter is a two-year technical training course covering mechanical fitting, measurement, marking, cutting, drilling, assembly and workshop practices.',
@@ -67,7 +67,7 @@ const trades = [
   {
     name: 'Turner',
     slug: 'turner',
-    image: '/images/turner-workshop.png',
+    image: '/images/turner-workshop.jpg',
     icon: '🔧',
     description:
       'Turner is a two-year technical training course covering lathe machine operations, machining processes, precision measurement and manufacturing practices.',
@@ -380,10 +380,10 @@ function HomePage() {
       </summary>
       <div className="category-photo-grid">
         {[
-          "/images/main-building.png",
-          "/images/electronics-lab.png",
-          "/images/fitter-workshop.png",
-          "/images/turner-workshop.png"
+          "/images/main-building.jpg",
+          "/images/electronics-lab.jpg",
+          "/images/fitter-workshop.jpg",
+          "/images/turner-workshop.jpg"
         ].map(photo => (
           <img key={photo} src={photo} alt="Acharya ITI campus and facilities" />
         ))}

@@ -89,7 +89,7 @@ a {
   min-height: 520px;
   background:
     linear-gradient(90deg, rgba(9, 35, 65, .85), rgba(9, 35, 65, .30)),
-    url('/images/main-building.png') center/cover no-repeat;
+    url('/images/main-building.jpg') center/cover no-repeat;
 }
 
 .hero-overlay {
